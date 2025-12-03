@@ -1,0 +1,20 @@
+# Sensitive Data
+cookies.json
+.env
+
+# Generated Files
+downloads/
+debug_screenshots/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.mypy_cache/
+.venv/
+venv/
+ENV/
+
+# OS
+.DS_Store
